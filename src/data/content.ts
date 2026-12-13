@@ -1,25 +1,25 @@
 export const content = {
   introduction: {
-    eyebrow: "01 / A LITTLE SOMETHING",
+    eyebrow: "Just a litte gift for you",
     opening: "Some people make ordinary days feel",
     emphasis: "a little more special.",
     message:
       "This is simply a small reminder of how much someone can mean in another person’s life.",
-    footnote: "Nothing grand. Just something honest.",
+    footnote: "Just something honest.",
   },
   memories: [
     {
-      label: "01 — THE BEGINNING",
+      label: "01 — The Moment Everything Felt Different.",
       title: "The moment everything felt different.",
       paragraph:
-        "It wasn’t a grand moment. It was something quieter — a conversation, a smile, the way you made an ordinary day feel a little less ordinary. Somewhere in between, I found myself looking forward to you.",
+        "You are in my thoughts more often than words could ever explain. Somehow, every little moment of my day finds its way back to you. I can’t imagine my days without you, nor can I picture a future where your presence isn’t something I look forward to. Even in the quietest moments, a part of my mind is always with you. It’s hard to explain, but life simply feels different when you are part of it.",
       caption: "Some beginnings happen quietly.",
     },
     {
       label: "02 — MEMORIES",
-      title: "Little moments, lasting memories.",
+      title: "The Little Things I Miss.",
       paragraph:
-        "The conversations that lasted a little longer. The laughter over nothing in particular. Those simple moments may have seemed small, but they became the ones I keep returning to. Somehow, the best memories always have you in them.",
+        "Sometimes, you’d say things just to get on my nerves, and honestly, I wasn’t always a fan of those jokes. But somehow, I knew you enjoyed seeing my reactions. Looking back, even those little moments have their own place in my memories. It’s funny how the things that used to annoy me can become the things I find myself missing.",
       caption: "The little things were never really little.",
     },
   ],
@@ -31,7 +31,7 @@ export const content = {
       "Some people are a beautiful part of the story. You are one of mine.",
     ],
     signature: "With appreciation,",
-    sender: "Me.",
+    sender: "Your fan)))",
   },
 };
 
