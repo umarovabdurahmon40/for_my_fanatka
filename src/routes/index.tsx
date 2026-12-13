@@ -1,23 +1,59 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Botanical, Continue, Divider, Reveal, Star } from "../components/letter/Details";
+import { content, pageHead } from "../data/content";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () =>
+    pageHead(
+      "Just a little something for you",
+      "A small, heartfelt reminder of how special you are.",
+    ),
+  component: Introduction,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+function Introduction() {
+  const text = content.introduction;
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <section className="intro-page page-enter">
+      <div className="intro-card">
+        <span className="card-corner corner-tl" />
+        <span className="card-corner corner-tr" />
+        <span className="card-corner corner-bl" />
+        <span className="card-corner corner-br" />
+        <Botanical />
+        <Reveal>
+          <p className="eyebrow">{text.eyebrow}</p>
+        </Reveal>
+        <Reveal delay={0.12}>
+          <h1 className="intro-heading">
+            Just a little
+            <br />
+            <em>something</em>
+            <br />
+            for you.
+          </h1>
+        </Reveal>
+        <Reveal delay={0.25}>
+          <Divider />
+        </Reveal>
+        <Reveal delay={0.35}>
+          <p className="intro-opening">
+            {text.opening}
+            <br />
+            <span>{text.emphasis}</span>
+          </p>
+          <p className="intro-message">{text.message}</p>
+        </Reveal>
+        <Reveal delay={0.48}>
+          <Continue to="/memories" />
+        </Reveal>
+        <Reveal delay={0.6}>
+          <p className="intro-footnote">{text.footnote}</p>
+        </Reveal>
+      </div>
+      <div className="under-card">
+        <Star />
+        <span>A SMALL GESTURE. A SINCERE FEELING.</span>
+      </div>
+    </section>
   );
 }

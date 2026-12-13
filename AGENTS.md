@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Letter architecture
+- Keep the three chapters as TanStack file routes; the root LetterShell owns navigation and audio so playback persists across chapters.
+- Keep editable letter text in src/data/content.ts and all replaceable media in src/data/media.ts to simplify personalization.
+- Use src/styles.css semantic colors and typography for the restrained editorial letter; honor reduced-motion preferences for every animation.
+- Use Radix Dialog for photograph lightboxes to retain focus trapping, Escape dismissal, and focus restoration.
